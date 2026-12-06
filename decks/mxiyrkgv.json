@@ -1,0 +1,910 @@
+{
+ "format": "zotero-flashcards-deck",
+ "version": 1,
+ "id": "mxiyrkgv",
+ "title": "Vprašanja za izpit",
+ "collection": "SFU II › Socialno varstvo",
+ "cards": [
+  {
+   "id": "1tgfnfs",
+   "front": "Opiši zgodovinski razvoj socialnega varstva v Sloveniji po obdobjih.",
+   "back": "• Avstro-Ogrska: korenine sistema v revščinski in ubožni oskrbi; prva socialna zakonodaja v 19. in 20. stoletju. \n• Jugoslavija: sistem socialnega skrbstva, vezan na delovna razmerja in samoupravne skupnosti. \n• Po osamosvojitvi (1991): lasten Zakon o socialnem varstvu (1992) in mreža centrov za socialno delo. \n• Vstop v EU (2004): uskladitev s standardi socialne politike EU in novi viri financiranja (Evropski socialni sklad). \n• Danes: sistem se še razvija, npr. z uvedbo dolgotrajne oskrbe in osebne asistence v zadnjih letih."
+  },
+  {
+   "id": "715yt4",
+   "front": "Naštej ključne mejnike sistema po osamosvojitvi.",
+   "back": "1992 Zakon o socialnem varstvu (ZSV), 2004 vstop v EU, uvedba dolgotrajne oskrbe, uvedba osebne asistence."
+  },
+  {
+   "id": "1net43p",
+   "front": "Kaj je prinesel vstop v EU?",
+   "back": "Uskladitev s standardi socialne politike EU in nove vire financiranja (Evropski socialni sklad)."
+  },
+  {
+   "id": "z58pv7",
+   "front": "Naštej temeljna načela sistema socialnega varstva.",
+   "back": "Dostopnost, individualizacija obravnave, prostovoljnost, varovanje dostojanstva in zasebnosti, subsidiarnost."
+  },
+  {
+   "id": "1vyefbg",
+   "front": "Kaj je načelo dostopnosti?",
+   "back": "Storitve morajo biti dosegljive vsem, ki jih potrebujejo, ne glede na kraj bivanja."
+  },
+  {
+   "id": "13ucedp",
+   "front": "Kaj je načelo individualizacije obravnave?",
+   "back": "Pomoč se prilagodi konkretni situaciji in potrebam osebe."
+  },
+  {
+   "id": "16cxpop",
+   "front": "Kaj je načelo prostovoljnosti in kdaj velja izjema?",
+   "back": "Uporabnik praviloma sam privoli v obravnavo. Izjema so zakonsko določeni primeri, npr. ogroženi otroci."
+  },
+  {
+   "id": "110l2i4",
+   "front": "Kaj pomeni načelo varovanja dostojanstva in zasebnosti?",
+   "back": "Dostojanstvo in zasebnost uporabnika se varujeta skozi celoten postopek."
+  },
+  {
+   "id": "1oqwl88",
+   "front": "Kaj je načelo subsidiarnosti?",
+   "back": "Najprej se aktivirajo lastni viri in mreža (družina, skupnost), šele nato javni sistem."
+  },
+  {
+   "id": "gycbn9",
+   "front": "Katera področja vključuje socialna politika?",
+   "back": "Socialno varstvo, trg dela, stanovanjsko politiko, družinsko politiko in pokojninski sistem."
+  },
+  {
+   "id": "b8w5pn",
+   "front": "Katero ministrstvo oblikuje politiko socialnega varstva?",
+   "back": "Ministrstvo za demografijo, družino in socialne zadeve. Do preoblikovanja vlade leta 2026 je področje pokrivalo Ministrstvo za delo, družino, socialne zadeve in enake možnosti."
+  },
+  {
+   "id": "1g4yfuk",
+   "front": "Iz katerih virov se financira socialno varstvo?",
+   "back": "Iz državnega proračuna, občinskih sredstev, prispevkov in evropskih skladov."
+  },
+  {
+   "id": "4trfaj",
+   "front": "Kateri dokument določa strateške cilje socialnega varstva za daljše obdobje?",
+   "back": "Resolucija o nacionalnem programu socialnega varstva."
+  },
+  {
+   "id": "jiit2r",
+   "front": "Katerim spremembam se mora sistem nenehno prilagajati?",
+   "back": "Demografskim spremembam: staranju prebivalstva in spremenjenim družinskim oblikam."
+  },
+  {
+   "id": "1idj8fy",
+   "front": "Naštej izvajalce socialnega varstva.",
+   "back": "Centri za socialno delo (CSD), javni socialnovarstveni zavodi, koncesionarji, zasebniki z licenco, nevladne organizacije in prostovoljstvo."
+  },
+  {
+   "id": "1ooolz0",
+   "front": "Kaj so centri za socialno delo?",
+   "back": "Mreža javnih zavodov, ki so prva točka stika za uporabnike po vsej Sloveniji."
+  },
+  {
+   "id": "76szsn",
+   "front": "Kaj so javni socialnovarstveni zavodi? Navedi primere.",
+   "back": "Javni zavodi, ki izvajajo socialnovarstvene storitve, npr. domovi za starejše, varstveno-delovni centri in vzgojni zavodi."
+  },
+  {
+   "id": "cey4wv",
+   "front": "V čem se razlikujeta koncesionar in zasebnik z licenco?",
+   "back": "• Koncesionar je zasebnik, ki storitve izvaja v okviru javne mreže s koncesijo države ali občine. \n• Zasebnik z licenco storitve izvaja samostojno, izven javne mreže."
+  },
+  {
+   "id": "udm3wn",
+   "front": "Kakšna je vloga nevladnih organizacij in prostovoljstva?",
+   "back": "Dopolnjujejo javni sistem; pogosto so prilagodljivejše in bližje uporabniku."
+  },
+  {
+   "id": "hhpckf",
+   "front": "Naštej naloge centra za socialno delo.",
+   "back": "• Prva socialna pomoč: informiranje in usmerjanje osebe v stiski k ustrezni pomoči. \n• Osebna pomoč in pomoč družini: svetovanje pri reševanju osebnih in družinskih težav. \n• Izvajanje javnih pooblastil: odločanje o pravicah iz javnih sredstev, skrbništvo, posvojitve, rejništvo. \n• Obravnava ogroženih otrok in družinskih razmerij: ukrepi za zaščito koristi otroka. \n• Obravnava žrtev nasilja v družini."
+  },
+  {
+   "id": "6aokct",
+   "front": "Kako sta v sistemu zagotovljena nadzor in kakovost?",
+   "back": "• Inšpekcijski nadzor spremlja zakonitost dela izvajalcev. \n• Strokovni svet zavoda in redna supervizija zaposlenih prispevata h kakovosti strokovnega dela na CSD. \n• Uporabniki imajo pravico do pritožbe zoper odločbe in ravnanje izvajalcev. \n• Za javne socialnovarstvene zavode veljajo standardi kakovosti in normativi za izvajanje storitev."
+  },
+  {
+   "id": "vdjg73",
+   "front": "Kdo spremlja zakonitost dela izvajalcev socialnega varstva?",
+   "back": "Inšpekcijski nadzor."
+  },
+  {
+   "id": "17e1lo0",
+   "front": "S katero kadrovsko težavo se sooča sistem in kakšna je njena posledica?",
+   "back": "S kadrovsko podhranjenostjo in preobremenjenostjo strokovnih delavcev, kar vpliva na kakovost obravnave."
+  },
+  {
+   "id": "v2jl8r",
+   "front": "Naštej storitve po Zakonu o socialnem varstvu.",
+   "back": "Prva socialna pomoč, osebna pomoč, pomoč družini za dom, institucionalno varstvo, pomoč na domu."
+  },
+  {
+   "id": "v5lpyp",
+   "front": "Kaj je prva socialna pomoč?",
+   "back": "Enkraten stik, informiranje o možnostih reševanja stiske."
+  },
+  {
+   "id": "19au87m",
+   "front": "Kaj je osebna pomoč?",
+   "back": "Svetovanje, urejanje in vodenje pri reševanju osebnih težav."
+  },
+  {
+   "id": "11rta2p",
+   "front": "Kaj je pomoč družini za dom?",
+   "back": "Podpora družini pri vsakodnevnem funkcioniranju."
+  },
+  {
+   "id": "ul0ffa",
+   "front": "Kaj je institucionalno varstvo?",
+   "back": "Celodnevna ali dnevna oskrba v zavodu, npr. v domu za starejše."
+  },
+  {
+   "id": "kor677",
+   "front": "Kaj je pomoč na domu?",
+   "back": "Storitev, ki osebi omogoča ostati v domačem okolju kljub potrebi po podpori."
+  },
+  {
+   "id": "aqwvi6",
+   "front": "Naštej javna pooblastila centra za socialno delo.",
+   "back": "• Odločanje o denarni socialni pomoči in drugih pravicah iz javnih sredstev. \n• Vodenje postopkov skrbništva za osebe, ki ne morejo same skrbeti zase. \n• Vodenje postopkov posvojitve in rejništva. \n• Priprava strokovnih mnenj za sodišče v družinskih in varstvenih zadevah. \n• Izvajanje ukrepov za zaščito koristi otroka."
+  },
+  {
+   "id": "9rctae",
+   "front": "Kaj so socialnovarstveni programi in komu so namenjeni?",
+   "back": "Programi za posebne ranljive skupine, ki dopolnjujejo obvezne storitve in omogočajo prilagojene, skupnostne oblike pomoči. Pogosto jih izvajajo NVO s sofinanciranjem države ali občine."
+  },
+  {
+   "id": "mbbdgr",
+   "front": "Navedi primere socialnovarstvenih programov.",
+   "back": "Dnevni centri za brezdomce, varne hiše, programi za osebe s težavami v duševnem zdravju, materinski domovi."
+  },
+  {
+   "id": "1sfz09z",
+   "front": "Kako se programi financirajo in kako se spremlja njihova kakovost?",
+   "back": "Sofinancirajo se prek javnih razpisov ministrstva za določeno obdobje (npr. 5 let). Kakovost se spremlja z letnimi poročili in evalvacijami."
+  },
+  {
+   "id": "1dmk2a0",
+   "front": "Naštej denarne pravice iz javnih sredstev.",
+   "back": "Denarna socialna pomoč (DSP), varstveni dodatek, otroški dodatek in subvencije (vrtec, najemnina, malica), izredna denarna socialna pomoč."
+  },
+  {
+   "id": "1h5y3g1",
+   "front": "Kaj je denarna socialna pomoč?",
+   "back": "Temeljni dohodek za osebe brez zadostnih sredstev za preživetje."
+  },
+  {
+   "id": "1de9unh",
+   "front": "Komu je namenjen varstveni dodatek?",
+   "back": "Osebam, ki si sredstev ne morejo zagotoviti zaradi starosti ali invalidnosti."
+  },
+  {
+   "id": "1pk3nn9",
+   "front": "Od česa sta odvisna otroški dodatek in subvencije?",
+   "back": "Od dohodkovnega cenzusa družine."
+  },
+  {
+   "id": "1umaei4",
+   "front": "Kaj je izredna denarna socialna pomoč?",
+   "back": "Enkratna pomoč ob nepredvideni stiski, npr. ob naravni nesreči ali visokih stroških zdravljenja."
+  },
+  {
+   "id": "1l88frg",
+   "front": "Kateri zakon ureja postopke za te pravice in kje se odda vloga?",
+   "back": "Zakon o uveljavljanju pravic iz javnih sredstev (ZUPJS); vloga se odda na CSD."
+  },
+  {
+   "id": "1bojebe",
+   "front": "Opiši postopek uveljavljanja pravic po ZUPJS.",
+   "back": "• Vloga se odda na pristojnem CSD, možno tudi elektronsko prek portala. \n• Upošteva se dohodkovni in premoženjski cenzus celotne družine, ne le posameznika. \n• Za več pravic hkrati praviloma zadošča ena, enotna vloga. \n• Zoper odločbo CSD je mogoča pritožba na ministrstvo, nato upravni spor. \n• Nepravilno prijavljeni podatki lahko privedejo do obveznosti vračila neupravičeno prejetih sredstev."
+  },
+  {
+   "id": "19uphy0",
+   "front": "Kaj lahko stori uporabnik, ki se ne strinja z odločbo CSD?",
+   "back": "Vloži pritožbo na ministrstvo, nato lahko sproži upravni spor."
+  },
+  {
+   "id": "5y3x5x",
+   "front": "Kaj pomeni socialna vključenost?",
+   "back": "Omogočanje enakopravnega sodelovanja v družbi kljub oviram ali stiski."
+  },
+  {
+   "id": "1hcmx15",
+   "front": "Kaj uvaja Zakon o dolgotrajni oskrbi in na čem je poudarek?",
+   "back": "Novo, samostojno pravico do oskrbe za osebe, odvisne od pomoči drugih. Poudarek je na oskrbi na domu in v skupnosti namesto avtomatske institucionalizacije (deinstitucionalizacija)."
+  },
+  {
+   "id": "19eswzi",
+   "front": "Kaj dopolnjuje formalne oblike podpore?",
+   "back": "Prostovoljstvo in medgeneracijski programi."
+  },
+  {
+   "id": "1midhrv",
+   "front": "Zakaj je razumevanje socialne vključenosti pomembno za psihoterapevtsko prakso?",
+   "back": "Ker duševna stiska pogosto sovpada s socialno izključenostjo."
+  },
+  {
+   "id": "1n3zvvu",
+   "front": "Kaj je socialno delo in kakšen je njegov odnos do psihoterapije?",
+   "back": "Samostojna strokovna in znanstvena disciplina, ločena od psihoterapije, a z njo pogosto komplementarna."
+  },
+  {
+   "id": "100bilu",
+   "front": "Naštej temeljne metode socialnega dela.",
+   "back": "Delo s posameznikom, delo z družino, delo s skupino in delo v skupnosti."
+  },
+  {
+   "id": "94e6un",
+   "front": "Kakšno vlogo pogosto opravlja socialni delavec?",
+   "back": "Vlogo koordinatorja pomoči in povezovalca med različnimi viri podpore."
+  },
+  {
+   "id": "1f0ndgc",
+   "front": "Kaj poudarja etični kodeks socialnih delavcev?",
+   "back": "Spoštovanje avtonomije, dostojanstva in socialne pravičnosti."
+  },
+  {
+   "id": "1s572x0",
+   "front": "Zakaj je v socialnem delu pomembna supervizija?",
+   "back": "Za preprečevanje izgorelosti; enako pomembna je kot v psihoterapiji."
+  },
+  {
+   "id": "1a7brxh",
+   "front": "Kje se srečata socialno delo in psihoterapija?",
+   "back": "• Klient v psihoterapiji pogosto vzporedno potrebuje socialno pomoč (npr. ob stanovanjski ali finančni stiski). \n• CSD lahko psihoterapevta prosi za mnenje ali sodelovanje pri obravnavi družine ali otroka. \n• Multidisciplinarni timi (CSD, zdravstvo, šola, NVO) združujejo stroke pri kompleksnih primerih."
+  },
+  {
+   "id": "1guf1ot",
+   "front": "Zakaj je pomembna jasna razmejitev vlog med strokama?",
+   "back": "Preprečuje podvajanje dela in zmedo pri klientu."
+  },
+  {
+   "id": "11w421a",
+   "front": "Kaj je pogoj za vsako izmenjavo informacij med izvajalci?",
+   "back": "Spoštovanje varstva osebnih podatkov."
+  },
+  {
+   "id": "baqze",
+   "front": "Zakaj psihoterapevt potrebuje znanje o socialnem varstvu?",
+   "back": "• Prepozna, kdaj klientova stiska izvira (tudi) iz socialne izključenosti ali revščine, ne le iz individualne dinamike. \n• Omogoča hitro in ustrezno napotitev, namesto da bi klienta pustil brez rešitve. \n• Krepi njegovo verodostojnost pri sodelovanju z drugimi strokami. \n• Pripravi ga na sodelovanje s CSD pri občutljivih temah, npr. pri nasilju v družini. \n• Je del temeljnih kompetenc za interdisciplinarno delo, ki jih pričakuje sodobna praksa."
+  },
+  {
+   "id": "1m3k79g",
+   "front": "Kaj sme psihoterapevt deliti s socialno delavko na CSD o skupnem klientu?",
+   "back": "Le nujno potrebno; spoštovati mora mejo zaupnosti."
+  },
+  {
+   "id": "18ekz0x",
+   "front": "Primer: Psihoterapevt ugotovi, da je klientova tesnoba tesno povezana z grozečo deložacijo in izgubo zaposlitve. Kaj je strokovno najustreznejše?",
+   "back": "Prepozna socialno razsežnost stiske in klienta ustrezno napoti na CSD oziroma k pristojnemu izvajalcu, ob spoštovanju varstva osebnih podatkov pri morebitni izmenjavi informacij. Socialnih zadev ne prevzame sam in stiske ne obravnava le kot intrapsihične dinamike."
+  },
+  {
+   "id": "1q9k2se",
+   "front": "Kaj je rejništvo?",
+   "back": "Začasna oblika varstva otroka v drugi družini, kadar starši (začasno) ne morejo skrbeti zanj."
+  },
+  {
+   "id": "1wx57sc",
+   "front": "Kaj je posvojitev?",
+   "back": "Trajna oblika, pri kateri posvojitelji pridobijo vse pravice in dolžnosti bioloških staršev."
+  },
+  {
+   "id": "1idt1y",
+   "front": "Kdo vodi postopek rejništva in posvojitve in kaj pri tem oceni?",
+   "back": "Center za socialno delo; oceni primernost rejniške oziroma posvojiteljske družine."
+  },
+  {
+   "id": "1ckssxi",
+   "front": "Katero načelo je vodilno pri odločanju o rejništvu, posvojitvi in vzgojnih ukrepih?",
+   "back": "Korist otroka, ne želje odraslih po starševstvu."
+  },
+  {
+   "id": "m1brvn",
+   "front": "Kakšno podporo prejemajo rejniške družine?",
+   "back": "Usposabljanje in stalno podporo CSD."
+  },
+  {
+   "id": "z4jq7u",
+   "front": "Kdaj in kdo lahko izreče vzgojne ukrepe? Navedi primer.",
+   "back": "Sodišče, kadar starši ne izvršujejo starševske skrbi ustrezno. Primer: nadzor CSD nad izvrševanjem starševske skrbi."
+  },
+  {
+   "id": "1gk8ok7",
+   "front": "Kaj je mogoče v skrajnih primerih?",
+   "back": "Odvzem otroka iz družine in namestitev v rejniško družino ali zavod."
+  },
+  {
+   "id": "1rdo627",
+   "front": "Kakšno pravico ima otrok v postopkih?",
+   "back": "Pravico do izražanja mnenja, ki se upošteva glede na njegovo starost in zrelost."
+  },
+  {
+   "id": "1r7iqx6",
+   "front": "Katere manj invazivne oblike pomoči lahko CSD ponudi družini?",
+   "back": "Svetovanje ali družinsko konferenco."
+  },
+  {
+   "id": "1q87wk3",
+   "front": "Kaj je bistvo družinske konference (družinskega srečanja)?",
+   "back": "Družina (starši, otrok, širša družina) ob CSD sama predlaga rešitev za varstvo otroka. Gre za participativen pristop namesto izključno formalnega odločanja."
+  },
+  {
+   "id": "1kopzww",
+   "front": "Komu so namenjeni vzgojni zavodi in stanovanjske skupine?",
+   "back": "Mladostnikom s hujšimi vedenjskimi in čustvenimi težavami."
+  },
+  {
+   "id": "m6mgmm",
+   "front": "Katera pravila veljajo za mladoletne prestopnike?",
+   "back": "Posebna, vzgojno naravnana pravila kazenskega postopka. Poudarek je na vzgojnih ukrepih (npr. nadzorstvo, oddaja v vzgojni zavod) namesto klasičnega kaznovanja."
+  },
+  {
+   "id": "to9hna",
+   "front": "Kakšna je vloga CSD pri mladoletniškem prestopništvu?",
+   "back": "Sodeluje pri pripravi socialne anamneze za sodišče."
+  },
+  {
+   "id": "1c4p5cy",
+   "front": "Kdo izvaja preventivo za mlade s tveganim vedenjem in zakaj je zgodnja obravnava pomembna?",
+   "back": "Mladinski centri in NVO. Zgodnja obravnava zmanjšuje tveganje za ponovitev in dolgoročno socialno izključenost."
+  },
+  {
+   "id": "184csrp",
+   "front": "Primer: Kaj najbolj razlikuje posvojitev od rejništva?",
+   "back": "Posvojitev je trajna in posvojitelji prevzamejo vse pravice in dolžnosti staršev; rejništvo je začasna oblika varstva."
+  },
+  {
+   "id": "1j2tkmm",
+   "front": "Komu se odredi skrbništvo?",
+   "back": "Osebi, ki zaradi duševne bolezni, motnje ali drugih razlogov ne more sama skrbeti za svoje pravice in koristi."
+  },
+  {
+   "id": "1d4h9zw",
+   "front": "Kdo in v katerem postopku odloči o odvzemu poslovne sposobnosti?",
+   "back": "Sodišče v nepravdnem postopku. Odvzem je lahko delen ali popoln; sodišče imenuje tudi skrbnika."
+  },
+  {
+   "id": "1z0m28d",
+   "front": "Kakšna je vloga CSD pri skrbništvu?",
+   "back": "Vodi register skrbnikov in nadzoruje njihovo delo."
+  },
+  {
+   "id": "19fzs0b",
+   "front": "Kaj je cilj sodobne ureditve skrbništva?",
+   "back": "Čim manj omejujoč ukrep, ki ohranja čim več avtonomije osebe."
+  },
+  {
+   "id": "e1g3si",
+   "front": "Kakšne so dolžnosti skrbnika?",
+   "back": "Ravnati mora v korist varovanca in redno poročati CSD (enkrat letno). Za pomembnejše posle, npr. prodajo nepremičnine, potrebuje dovoljenje CSD."
+  },
+  {
+   "id": "1r6e14e",
+   "front": "Kaj vključuje invalidsko varstvo?",
+   "back": "Pravice iz pokojninskega in invalidskega zavarovanja ter socialnega varstva."
+  },
+  {
+   "id": "ov4z0",
+   "front": "Kaj uvaja Zakon o osebni asistenci in komu je namenjen?",
+   "back": "Pravico do osebne asistence za osebe, ki zaradi invalidnosti potrebujejo pomoč pri vsakodnevnih opravilih."
+  },
+  {
+   "id": "1ymja65",
+   "front": "Kaj je namen osebne asistence?",
+   "back": "Omogočiti neodvisno življenje in enakopravno vključenost v skupnost."
+  },
+  {
+   "id": "mq1rto",
+   "front": "Kaj je ključna značilnost osebne asistence?",
+   "back": "Uporabnik izbere osebnega asistenta in soodloča o obsegu ter vrsti pomoči."
+  },
+  {
+   "id": "5op444",
+   "front": "V čem se osebna asistenca razlikuje od institucionalnega varstva?",
+   "back": "Krepi samostojnost namesto odvisnosti od ustanove."
+  },
+  {
+   "id": "ocpe6s",
+   "front": "Kaj je treba vedeti o trenutni ureditvi osebne asistence?",
+   "back": "Področje se prenavlja: v obravnavi je nov, spremenjen zakon o osebni asistenci, zato je treba najnovejše stanje preveriti na gov.si."
+  },
+  {
+   "id": "16hm7mx",
+   "front": "Kaj nudijo varstveno-delovni centri (VDC) in komu?",
+   "back": "Dnevno varstvo, usposabljanje in delo pod prilagojenimi pogoji za osebe z motnjami v duševnem razvoju."
+  },
+  {
+   "id": "1uvozn5",
+   "front": "Kaj je zaposlitvena rehabilitacija?",
+   "back": "Pomoč osebam z invalidnostjo pri usposabljanju in vključevanju na trg dela."
+  },
+  {
+   "id": "14kq835",
+   "front": "Kaj omogočajo zaposlitveni centri in invalidska podjetja?",
+   "back": "Zaposlitev pod posebnimi pogoji."
+  },
+  {
+   "id": "hltss9",
+   "front": "Kaj je cilj storitev za osebe z invalidnostjo in kako se povezujejo?",
+   "back": "Čim večja socialna vključenost in ekonomska neodvisnost uporabnikov. Storitve se povezujejo v celosten, individualiziran načrt podpore posamezniku."
+  },
+  {
+   "id": "1411yg9",
+   "front": "Primer: Kaj velja za skrbništvo za odrasle?",
+   "back": "Skrbnik poroča CSD enkrat letno, za pomembnejše posle (npr. prodajo nepremičnine) pa potrebuje dovoljenje CSD. Skrbništvo ne pomeni, da oseba nima več nobene besede, in skrbnik ni nujno CSD."
+  },
+  {
+   "id": "1ux8ckl",
+   "front": "S katerimi izzivi staranja prebivalstva se sooča Slovenija?",
+   "back": "• Izrazito staranje prebivalstva in naraščajoč delež oseb, starih 80 let in več. • Potrebe po dolgotrajni oskrbi naraščajo hitreje kot kadrovski in finančni viri. • Neformalni oskrbovalci (družinski člani) opravijo velik delež oskrbe, pogosto brez ustrezne podpore. • Osamljenost in socialna izključenost starejših postajata pomembna javna tema."
+  },
+  {
+   "id": "1tb19ik",
+   "front": "Kdo opravi velik delež oskrbe starejših?",
+   "back": "Neformalni oskrbovalci, tj. družinski člani, pogosto brez ustrezne podpore."
+  },
+  {
+   "id": "1gpswln",
+   "front": "Kam se usmerjajo politike do starejših?",
+   "back": "V podaljševanje samostojnega bivanja starejših v domačem okolju."
+  },
+  {
+   "id": "h633da",
+   "front": "Kaj je dolgotrajna oskrba po zakonu in od kdaj velja?",
+   "back": "Samostojna pravica, ločena od zdravstvenega in dosedanjega socialnega sistema. Zakon velja od januarja 2024, pravice pa so se uvajale postopno."
+  },
+  {
+   "id": "sdot38",
+   "front": "Na podlagi česa se prizna pravica do dolgotrajne oskrbe?",
+   "back": "Na podlagi ocene potreb po pomoči pri vsakodnevnih opravilih, ugotovljene s posebnim ocenjevalnim orodjem."
+  },
+  {
+   "id": "bzu60q",
+   "front": "V katerih oblikah se izvaja dolgotrajna oskrba?",
+   "back": "Na domu, v skupnostnih oblikah (dnevni centri) ali institucionalno. Zadnje pravice (institucionalna oskrba, dnevno varstvo, denarni prejemek) so zaživele decembra 2025."
+  },
+  {
+   "id": "h43aib",
+   "front": "Katera nova poklica uvaja zakon o dolgotrajni oskrbi?",
+   "back": "Oskrbovalca in koordinatorja dolgotrajne oskrbe."
+  },
+  {
+   "id": "11wsljz",
+   "front": "Kako se financira dolgotrajna oskrba?",
+   "back": "Iz obveznega zdravstvenega zavarovanja, proračuna in doplačil uporabnikov."
+  },
+  {
+   "id": "12i7517",
+   "front": "Kaj nudijo domovi za starejše in s kakšno težavo se soočajo?",
+   "back": "Celodnevno institucionalno varstvo za osebe, ki doma ne morejo več živeti varno. Čakalne vrste so pogosto dolge, kar povečuje pritisk na družine."
+  },
+  {
+   "id": "1lmmxup",
+   "front": "Katere so alternative institucionalnemu varstvu starejših?",
+   "back": "• Pomoč na domu prek občin; razpoložljivost se med občinami precej razlikuje. \n• Dnevni centri za starejše in medgeneracijski centri kot vmesna, skupnostna oblika podpore."
+  },
+  {
+   "id": "1a19zui",
+   "front": "Kaj pri varstvu starejših spodbuja deinstitucionalizacija?",
+   "back": "Majhne, bivanju podobne enote namesto velikih ustanov."
+  },
+  {
+   "id": "19ykfa9",
+   "front": "Kateri dilemi odpira odločitev med oskrbo doma in v domu za starejše?",
+   "back": "Kaj je pomembnejše, varnost ali avtonomija, in kje je meja zmogljivosti družine."
+  },
+  {
+   "id": "7af27d",
+   "front": "Primer: Na podlagi česa se prizna pravica do dolgotrajne oskrbe: starosti, dohodka, ocene potreb ali odločitve zdravnika?",
+   "back": "Na podlagi ocene potreb po pomoči pri vsakodnevnih opravilih s posebnim ocenjevalnim orodjem."
+  },
+  {
+   "id": "ni1x5d",
+   "front": "Kakšna je vloga Zavoda RS za zaposlovanje (ZRSZ)?",
+   "back": "Vodi evidenco brezposelnih in izvaja ukrepe aktivne politike zaposlovanja."
+  },
+  {
+   "id": "17u2xvq",
+   "front": "Kaj vključuje aktivna politika zaposlovanja?",
+   "back": "Usposabljanja, subvencionirano zaposlitev in javna dela."
+  },
+  {
+   "id": "1dwr7bk",
+   "front": "Kako je dolgotrajna brezposelnost povezana z revščino in drugimi stiskami?",
+   "back": "Je pomemben dejavnik tveganja za revščino in socialno izključenost. Pogosto sovpada z zadolženostjo, stanovanjsko negotovostjo in duševnimi obremenitvami."
+  },
+  {
+   "id": "vc2x47",
+   "front": "Zakaj je pomembno sodelovanje med ZRSZ in CSD?",
+   "back": "Je ključno za celostno obravnavo oseb v dolgotrajni brezposelnosti."
+  },
+  {
+   "id": "btqjdy",
+   "front": "Kako se meri stopnja tveganja revščine?",
+   "back": "Glede na prag, določen kot 60 % medianskega ekvivalentnega dohodka gospodinjstva."
+  },
+  {
+   "id": "1kyta0k",
+   "front": "Katere skupine so najbolj ogrožene z revščino?",
+   "back": "Enostarševske družine, starejši, ki živijo sami, in dolgotrajno brezposelni."
+  },
+  {
+   "id": "1lht59p",
+   "front": "Kaj omogoča kazalnik EU-SILC?",
+   "back": "Primerjavo revščine in socialne izključenosti med državami EU."
+  },
+  {
+   "id": "e9fdp",
+   "front": "Kaj je materialna prikrajšanost?",
+   "back": "Kazalnik, ki poleg dohodka dopolnjuje sliko o revščini, npr. nezmožnost plačila nepričakovanega izdatka."
+  },
+  {
+   "id": "fbnfqo",
+   "front": "Kakšne posledice ima revščina otrok?",
+   "back": "Dolgoročne posledice za izobraževanje, zdravje in duševno počutje."
+  },
+  {
+   "id": "138lf41",
+   "front": "Kaj pomeni socialna izključenost?",
+   "back": "Omejen dostop do virov, priložnosti in sodelovanja v družbi."
+  },
+  {
+   "id": "uqtk2l",
+   "front": "Katere so poti vključevanja?",
+   "back": "• Programi socialne aktivacije za postopno vključevanje dolgotrajno brezposelnih in socialno izključenih. \n• Stanovanjska politika (neprofitna najemna stanovanja), ki je pomemben, a pogosto premalo razvit del sistema. \n• Skupnostno delo in opolnomočenje uporabnikov, ki krepita njihovo lastno vlogo pri reševanju stisk."
+  },
+  {
+   "id": "f9n0w6",
+   "front": "Kaj lahko pri tem prepozna psihoterapevt?",
+   "back": "Kdaj je klientova stiska pretežno posledica strukturne izključenosti, ne le osebne dinamike."
+  },
+  {
+   "id": "y6jexh",
+   "front": "Kaj je »krog revščine« in kje ga je mogoče prekiniti?",
+   "back": "Prepletanje dejavnikov (brezposelnost, zadolženost, stanovanjska stiska, slabše zdravje, osamljenost), ki se medsebojno krepijo. Prekinejo ga lahko intervencije, kot so socialna aktivacija, osebna asistenca ali psihoterapija. Revščina je prepleten, ne izoliran pojav."
+  },
+  {
+   "id": "1d5levm",
+   "front": "Kako je urejena podpora prosilcem za mednarodno zaščito in beguncem?",
+   "back": "Prek posebnega sistema namestitve in podpore (azilni dom, integracijske hiše)."
+  },
+  {
+   "id": "1al641f",
+   "front": "Kateri so ključni izzivi integracije?",
+   "back": "Vključevanje v šolski sistem, učenje jezika in zaposlovanje."
+  },
+  {
+   "id": "fdz6ln",
+   "front": "Kdo zagotavlja osnovno socialno pomoč tujcem z urejenim statusom?",
+   "back": "CSD in NVO, ki pri tem sodelujejo."
+  },
+  {
+   "id": "1pnpzbk",
+   "front": "Kaj je kulturna kompetentnost in zakaj jo potrebujejo strokovni delavci?",
+   "back": "Dodatna občutljivost in znanje, ki ju zahtevajo kulturne razlike med strokovnimi delavci in uporabniki."
+  },
+  {
+   "id": "nkzm5d",
+   "front": "Katera vprašanja odpirajo migracije za psihoterapevtsko prakso?",
+   "back": "Travmo, izgubo in kulturno prilagoditev."
+  },
+  {
+   "id": "v3tkxk",
+   "front": "Kakšne prednosti in tveganja prinaša digitalizacija storitev?",
+   "back": "• Vedno več postopkov (npr. vloge za pravice iz javnih sredstev) je mogoče urediti elektronsko. \n• Olajša dostop mlajšim in mobilnim uporabnikom, a lahko poglobi izključenost starejših ali manj digitalno pismenih. \n• Spletno svetovanje in online psihosocialna pomoč postajata vse pomembnejša. \n• Varstvo osebnih podatkov je poseben izziv."
+  },
+  {
+   "id": "1d5xwhv",
+   "front": "Zakaj mora sistem ohraniti »analogne« poti dostopa?",
+   "back": "Za tiste, ki digitalnih orodij ne obvladajo."
+  },
+  {
+   "id": "1mg0gnw",
+   "front": "V katero smer se razvija sistem socialnega varstva?",
+   "back": "• Krepitev skupnostnih, deinstitucionaliziranih oblik podpore. \n• Večji poudarek na preventivi in zgodnji intervenciji namesto zgolj kriznega odzivanja. \n• Interdisciplinarno povezovanje (socialno delo, zdravstvo, psihoterapija, šolstvo) kot standard dobre prakse."
+  },
+  {
+   "id": "udxz61",
+   "front": "Kateri sistemski izziv ostaja eden večjih v Sloveniji?",
+   "back": "Pomanjkanje kadra v socialnem varstvu."
+  },
+  {
+   "id": "d6p327",
+   "front": "Zakaj je razumevanje teh trendov pomembno za psihoterapevta?",
+   "back": "Za umestitev lastne prakse v širši kontekst pomoči ljudem."
+  },
+  {
+   "id": "1pfwcw9",
+   "front": "Koga ZPND šteje za družinskega člana?",
+   "back": "Opredelitev je široka: vključuje tudi nekdanje partnerje in osebe, ki živijo v skupnem gospodinjstvu."
+  },
+  {
+   "id": "d0ysrl",
+   "front": "Kaj je namen ZPND?",
+   "back": "Preprečevanje nasilja, varstvo žrtev in obravnava povzročiteljev."
+  },
+  {
+   "id": "yv1m5p",
+   "front": "Katero je temeljno načelo ZPND?",
+   "back": "Varovanje dostojanstva in koristi žrtve, zlasti kadar je žrtev otrok."
+  },
+  {
+   "id": "1c76qfm",
+   "front": "Kdaj zakon prepoveduje posredovanje med žrtvijo in povzročiteljem?",
+   "back": "Kadar bi posredovanje ogrozilo žrtev."
+  },
+  {
+   "id": "1b2cp0r",
+   "front": "Ali je nasilje v družini zasebna zadeva?",
+   "back": "Ne. Obravnavano je kot javna, ne le zasebna zadeva."
+  },
+  {
+   "id": "17sqw6b",
+   "front": "Naštej oblike nasilja po ZPND.",
+   "back": "Fizično, psihično, spolno, ekonomsko nasilje in zanemarjanje; dodatno še zalezovanje."
+  },
+  {
+   "id": "xh3dur",
+   "front": "Kaj je fizično nasilje?",
+   "back": "Vsaka uporaba fizične sile, ki pri družinskem članu povzroči bolečino, strah ali ponižanje."
+  },
+  {
+   "id": "9nw0h2",
+   "front": "Kaj je psihično nasilje?",
+   "back": "Dejanja, ki povzročijo strah, ponižanje, občutek manjvrednosti ali ogroženosti."
+  },
+  {
+   "id": "134xvab",
+   "front": "Kaj je spolno nasilje?",
+   "back": "Ravnanja s spolno vsebino, ki jim družinski član nasprotuje."
+  },
+  {
+   "id": "131zo3a",
+   "front": "Kaj je ekonomsko nasilje?",
+   "back": "Neupravičeno nadzorovanje ali omejevanje pri razpolaganju z dohodki ali premoženjem."
+  },
+  {
+   "id": "q9w2w4",
+   "front": "Kaj je zanemarjanje?",
+   "back": "Opuščanje dolžne skrbi za družinskega člana, zlasti za otroke in odvisne osebe."
+  },
+  {
+   "id": "kmfo03",
+   "front": "Kaj je zalezovanje (stalking)?",
+   "back": "Dodatna oblika nasilja, ki jo zakonodaja vse bolj izrecno naslavlja."
+  },
+  {
+   "id": "16wrwn5",
+   "front": "Zakaj je nasilje pogosto težko prepoznati?",
+   "back": "Večina primerov vključuje več oblik hkrati, kombinirane oblike pa so teže prepoznavne kot samo fizično nasilje. Terapevt mora biti pozoren tudi na prikrite, »tihe« oblike, ne le na očitne poškodbe."
+  },
+  {
+   "id": "gpnuu7",
+   "front": "Primer: Klientka pove, da ji mož daje denar le za vsak nakup posebej in ji ne dovoli dostopa do skupnega računa. Za katero obliko nasilja gre?",
+   "back": "Za ekonomsko nasilje: neupravičeno nadzorovanje in omejevanje pri razpolaganju z dohodki."
+  },
+  {
+   "id": "cb3gec",
+   "front": "Kaj določa splošna dolžnost obveščanja (6. člen ZPND)?",
+   "back": "Organi, organizacije in nevladne organizacije morajo center za socialno delo takoj obvestiti, če izvedo za nasilje."
+  },
+  {
+   "id": "jgoo2",
+   "front": "Kdaj velja izjema od splošne dolžnosti obveščanja?",
+   "back": "Kadar žrtev obveščanju izrecno nasprotuje in ne gre za kaznivo dejanje."
+  },
+  {
+   "id": "h78wm2",
+   "front": "Kaj je namen dolžnosti obveščanja?",
+   "back": "Omogočiti zgodnjo intervencijo in zaščito žrtve."
+  },
+  {
+   "id": "j9n1nn",
+   "front": "Ali je pomembno, kako je oseba nasilje razkrila?",
+   "back": "Ne. Dolžnost velja ne glede na to, ali je oseba nasilje razkrila naključno ali namerno."
+  },
+  {
+   "id": "6fybx1",
+   "front": "Kakšne so posledice, če CSD ni obveščen?",
+   "back": "Neobveščanje lahko pomeni kršitev zakonske dolžnosti."
+  },
+  {
+   "id": "1e3llcr",
+   "front": "Kakšna je posebna dolžnost pri otrocih?",
+   "back": "• Vsakdo, torej tudi psihoterapevt, mora ne glede na poklicno skrivnost takoj obvestiti CSD, policijo ali državno tožilstvo, kadar sumi, da je otrok žrtev nasilja. \n• Dolžnost je absolutna in prevlada nad načelom molčnosti oziroma poklicne skrivnosti. \n• Opustitev prijave je lahko obravnavana kot kaznivo dejanje."
+  },
+  {
+   "id": "10njsw2",
+   "front": "Koga je treba obvestiti ob sumu nasilja nad otrokom?",
+   "back": "Center za socialno delo, policijo ali državno tožilstvo."
+  },
+  {
+   "id": "1ky7r33",
+   "front": "Kaj zadostuje za prijavo suma nasilja nad otrokom?",
+   "back": "Utemeljen sum, ne dokazana gotovost. Dvom o resnosti suma ni razlog za neukrepanje."
+  },
+  {
+   "id": "1xfzazv",
+   "front": "Ali je poklicna molčnost v psihoterapiji absolutna?",
+   "back": "Ne, ima zakonsko določene meje."
+  },
+  {
+   "id": "qnyvf6",
+   "front": "Kdaj naj psihoterapevt klientu razloži meje zaupnosti?",
+   "back": "Že ob začetku obravnave, v okviru informiranega soglasja."
+  },
+  {
+   "id": "1nerrkw",
+   "front": "Kako ravnati z odločitvijo o prijavi?",
+   "back": "Skrbno jo je treba dokumentirati, vključno z razlogi zanjo. V mejnih primerih je ključen posvet s supervizorjem ali kolegi."
+  },
+  {
+   "id": "1fa0cyo",
+   "front": "Ali prijava CSD pomeni konec terapije?",
+   "back": "Ne nujno; prijava ne pomeni nujno prekinitve terapevtskega odnosa s klientom."
+  },
+  {
+   "id": "4zd9p9",
+   "front": "Primer: Oče na terapiji pove, da je otroka udaril. Ali mora terapevt to prijaviti?",
+   "back": "Da. Gre za sum nasilja nad otrokom, kjer je dolžnost obveščanja absolutna in prevlada nad poklicno skrivnostjo."
+  },
+  {
+   "id": "t6zxdz",
+   "front": "Primer: Odrasla klientka razkrije nasilje, a prijave ne želi. Ali jo mora terapevt prijaviti?",
+   "back": "Odvisno. Če žrtev obveščanju izrecno nasprotuje in ne gre za kaznivo dejanje, velja izjema od splošne dolžnosti; sicer je treba CSD obvestiti. Odločitev in razloge je treba dokumentirati, v mejnem primeru pa se posvetovati s supervizorjem."
+  },
+  {
+   "id": "1vntsse",
+   "front": "Kakšna je vloga centra za socialno delo pri nasilju v družini?",
+   "back": "• Oceni stopnjo ogroženosti žrtve in pripravi načrt pomoči. \n• Povzročitelja lahko napoti v izobraževalne, zdravstvene ali psihosocialne programe. \n• Tesno sodeluje s policijo in sodiščem pri obravnavi primerov nasilja. \n• Vodi evidence primerov nasilja v družini na svojem območju. \n• Je osrednja točka koordinacije pomoči žrtvi na lokalni ravni."
+  },
+  {
+   "id": "b8p33j",
+   "front": "Kdo sestavlja multidisciplinarni tim?",
+   "back": "Predstavniki centra za socialno delo, zdravstva, policije, vzgojno-izobraževalnih zavodov in nevladnih organizacij."
+  },
+  {
+   "id": "j4v1f4",
+   "front": "Katere primere obravnava multidisciplinarni tim?",
+   "back": "Kompleksne oziroma dolgotrajne primere nasilja v družini."
+  },
+  {
+   "id": "18dlhvz",
+   "front": "Kaj omogoča multidisciplinarni tim in kaj je njegov namen?",
+   "back": "Omogoča izmenjavo informacij med strokami v okviru zakonskih pooblastil. Namen je celostna in usklajena obravnava, ne podvajanje dela."
+  },
+  {
+   "id": "1jou092",
+   "front": "Kakšna je lahko vloga psihoterapevta v multidisciplinarnem timu?",
+   "back": "V tim je lahko vključen kot zunanji strokovnjak za posamezen primer."
+  },
+  {
+   "id": "5pbeyn",
+   "front": "Katere ukrepe za zaščito žrtve lahko odredi sodišče (19. člen ZPND)?",
+   "back": "• Prepoved vstopa v stanovanje, kjer živi žrtev. \n• Prepoved zadrževanja v bližini stanovanja ali kraja, kjer se žrtev redno zadržuje. \n• Prepoved približevanja žrtvi na določenih krajih. \n• Prepoved kakršnegakoli navezovanja stikov z žrtvijo, na katerikoli način."
+  },
+  {
+   "id": "15liwkj",
+   "front": "Kako hitro poteka postopek za izdajo ukrepa in kaj lahko stori policija?",
+   "back": "Postopek je nujen (hiter). Policija lahko povzročitelja takoj odstrani."
+  },
+  {
+   "id": "127p46d",
+   "front": "Primer: Kakšna je vloga multidisciplinarnega tima: nadomešča sodišče, obravnava le primere v sodnem postopku, je sestavljen samo iz psihoterapevtov ali kaj drugega?",
+   "back": "Obravnava kompleksne oziroma dolgotrajne primere nasilja v družini; sestavljajo ga CSD, zdravstvo, policija, vzgojno-izobraževalni zavodi in NVO."
+  },
+  {
+   "id": "ptclp6",
+   "front": "Kateri so telesni znaki nasilja?",
+   "back": "Nepojasnjene poškodbe, somatizacija, kronična napetost."
+  },
+  {
+   "id": "1d3c84t",
+   "front": "Kateri so vedenjski znaki nasilja?",
+   "back": "Strah, umik, pretirana budnost (hiperbudnost), izogibanje temam o družini."
+  },
+  {
+   "id": "1s8vfdr",
+   "front": "Kateri so znaki nasilja pri otrocih?",
+   "back": "Razvojna regresija, strah pred določenim staršem, pogosti izostanki od pouka."
+  },
+  {
+   "id": "wxe4ry",
+   "front": "Kateri so posredni znaki pri (domnevnem) povzročitelju?",
+   "back": "Nadzorovalno vedenje, minimiziranje, obtoževanje žrtve."
+  },
+  {
+   "id": "1lwbjnq",
+   "front": "Kaj poveča verjetnost pravočasnega prepoznavanja nasilja?",
+   "back": "Sistematično spraševanje (presejalna vprašanja)."
+  },
+  {
+   "id": "10yfd70",
+   "front": "Kakšna je naloga psihoterapevta pri nasilju v družini?",
+   "back": "Podpora in po potrebi napotitev. Psihoterapevt ni preiskovalec niti sodnik."
+  },
+  {
+   "id": "qryigi",
+   "front": "Kakšna naj bo dokumentacija terapevta?",
+   "back": "Natančna in dejanska, brez interpretacij izven njegove strokovne pristojnosti."
+  },
+  {
+   "id": "qd54i3",
+   "front": "Kaj je sekundarna viktimizacija?",
+   "back": "Ponovno podoživljanje travme brez potrebe; terapevt se ji mora izogibati."
+  },
+  {
+   "id": "1mqmenn",
+   "front": "Kaj naj terapevt stori, ko primer presega njegovo pristojnost?",
+   "back": "Prizna meje svoje strokovne pristojnosti in klienta po potrebi napoti naprej. Pri kompleksnih primerih je nujno sodelovanje s pravnimi in socialnimi strokovnjaki."
+  },
+  {
+   "id": "1w0cjd1",
+   "front": "Kaj naj terapevt predstavi klientki, ki razkrije nasilje v družini?",
+   "back": "Možnost prijave in vlogo centra za socialno delo."
+  },
+  {
+   "id": "1g5cuhj",
+   "front": "Kaj je sekundarna travmatizacija terapevta?",
+   "back": "Posledica dela s primeri nasilja, ki lahko prizadene terapevta samega."
+  },
+  {
+   "id": "uibcxt",
+   "front": "Kako lahko terapevt poskrbi zase?",
+   "back": "• Redna supervizija in intervizija sta ključni orodji za predelavo teh izkušenj. \n• Prepozna lastne meje in ve, kdaj primer napotiti naprej. \n• Skrb zase ni luksuz, temveč pogoj za dolgoročno vzdržno in kakovostno opravljanje poklica."
+  },
+  {
+   "id": "blwpgq",
+   "front": "Kakšna je vloga nevladnih organizacij?",
+   "back": "• Dopolnjujejo javni sistem (CSD, zdravstvo) in pogosto ponujajo hitrejši in manj formalen dostop do pomoči. \n• Specializirajo se za posamezne ranljive skupine: ženske, otroke, LGBTQ+ osebe, starejše. \n• Imajo pomembno vlogo pri ozaveščanju javnosti in destigmatizaciji težav. \n• So pogosto prvi stik, preden se oseba odloči za formalno prijavo ali obravnavo."
+  },
+  {
+   "id": "fdhhfn",
+   "front": "Kako se financirajo NVO?",
+   "back": "Iz državnih in občinskih sredstev, donacij ter evropskih projektov."
+  },
+  {
+   "id": "pcvxm8",
+   "front": "Naštej ključne organizacije za žrtve nasilja in njihovo vlogo.",
+   "back": "• Društvo SOS telefon za ženske in otroke – žrtve nasilja: svetovanje in podpora žrtvam. \n• Društvo za nenasilno komunikacijo: delo z žrtvami in s povzročitelji nasilja. \n• Varne hiše in materinski domovi po Sloveniji: začasno bivanje za žrtve v neposredni nevarnosti. \n• Društvo Ključ: pomoč žrtvam trgovine z ljudmi. \n• Zveza prijateljev mladine in centri za pomoč otrokom in mladostnikom."
+  },
+  {
+   "id": "h7n532",
+   "front": "Katera organizacija dela tudi s povzročitelji nasilja?",
+   "back": "Društvo za nenasilno komunikacijo."
+  },
+  {
+   "id": "u0tuvp",
+   "front": "Komu pomaga Društvo Ključ?",
+   "back": "Žrtvam trgovine z ljudmi."
+  },
+  {
+   "id": "1oz4608",
+   "front": "Naštej brezplačne telefonske linije, komu so namenjene in kdaj so dosegljive.",
+   "back": "• 116 123 – Zaupni telefon Samarijan in Sopotnik, za osebe v duševni stiski (24 ur na dan) \n• 080 11 55 – SOS telefon za ženske in otroke, žrtve nasilja (delavniki 12–22, vikend 18–22) \n• 116 111 – TOM telefon za otroke in mladostnike (tudi e-pošta in klepetalnica) (12–20) \n• 01 520 99 00 – Klic v duševni stiski (19–7)"
+  },
+  {
+   "id": "jluyh0",
+   "front": "Kateri spletni viri pomoči so bili predstavljeni?",
+   "back": "Tosemjaz.net, program Mira in seznam virov pomoči, ki ga objavlja NIJZ."
+  },
+  {
+   "id": "xhio3y",
+   "front": "Kako klienta povezati z ustrezno pomočjo?",
+   "back": "• Osnovni nabor kontaktov imej med obravnavo vedno na dosegu roke. \n• Klientu pripravi kratko »kartico virov«, ki mu olajša naslednji korak. \n• Spoštuj avtonomijo klienta pri odločitvi, ali in kdaj bo poiskal dodatno pomoč. \n• Napotitev ni prepustitev klienta: spremljanje po napotitvi je del kakovostne obravnave. \n• Mreženje z lokalnimi NVO olajša hitro in ustrezno povezovanje klientov s pomočjo."
+  },
+  {
+   "id": "1qlyr3x",
+   "front": "Ali napotitev pomeni, da terapevt klienta preda drugim?",
+   "back": "Ne. Napotitev ni prepustitev klienta; spremljanje po napotitvi je del kakovostne obravnave."
+  }
+ ],
+ "updated": "2026-12-06T08:23:17.089Z"
+}
